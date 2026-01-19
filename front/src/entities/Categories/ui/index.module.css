@@ -1,0 +1,24 @@
+.list {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  border: 2px solid wheat;
+  border-radius: 16px;
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card p {
+  line-height: 0%;
+}
+
+.card h2 {
+  line-height: 0%;
+}
